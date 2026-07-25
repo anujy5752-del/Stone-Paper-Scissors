@@ -10,6 +10,9 @@ A simple and interactive **Stone Paper Scissors** game built using **HTML, CSS, 
 - Clean and responsive UI
 - Beginner-friendly project
 
+## Live Demo
+  https://tubular-stardust-31664f.netlify.app/ 
+      Click the above link to play the game.
 ## 🛠️ Technologies Used
 
 - HTML5
